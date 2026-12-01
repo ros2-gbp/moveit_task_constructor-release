@@ -1,4 +1,4 @@
-From fdbe70a573bb62b1b37efe63df1dfaef2c868369 Mon Sep 17 00:00:00 2001
+From 7d716584bc8153b31f98cb1fda5e60e4969fb33a Mon Sep 17 00:00:00 2001
 From: Robert Haschke <rhaschke@techfak.uni-bielefeld.de>
 Date: Mon, 8 Dec 2025 15:58:52 +0100
 Subject: [PATCH] Remove moveit/__init__.py conflicting with moveit_py package
